@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Neon Nights",
+    "artist": "Synth Pulse",
+    "genre": "Synthwave",
+    "duration": 220,
+    "filePath": "/uploads/demo1.mp3"
+  },
+  {
+    "title": "Lo-Fi Rain",
+    "artist": "Study Session",
+    "genre": "Lo-Fi",
+    "duration": 190,
+    "filePath": "/uploads/demo2.mp3"
+  }
+]
